@@ -1,7 +1,7 @@
 <a href="https://github.com/dimabakhtin1/SensorHub_P2">
   <picture>
-    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/dimabakhtin1/dimabakhtin1/main/sensorhub-mobile.png?v=2">
-    <img width="100%" src="https://raw.githubusercontent.com/dimabakhtin1/dimabakhtin1/main/sensorhub-header.png?v=2" alt="Дмитрий Бахтин · Инженер-разработчик электроники. Разработка оборудования от технического задания до поставок">
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/dimabakhtin1/dimabakhtin1/422132bfb2c053603a0a44275208001192d52681/sensorhub-mobile.png">
+    <img width="100%" src="https://raw.githubusercontent.com/dimabakhtin1/dimabakhtin1/422132bfb2c053603a0a44275208001192d52681/sensorhub-header.png" alt="Дмитрий Бахтин · Инженер-разработчик электроники. Разработка оборудования от технического задания до поставок">
   </picture>
 </a>
 
